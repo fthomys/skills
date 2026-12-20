@@ -31,3 +31,7 @@ In Claude Code, type `/better-compact` or ask for it.
    the folder, and `description`, which says when Claude should use the skill.
 2. Put scripts and references the skill needs into the same folder.
 3. Add a line to the table above.
+
+## License
+
+[MIT](LICENSE). I don't accept contributions, see [CONTRIBUTING.md](CONTRIBUTING.md).
