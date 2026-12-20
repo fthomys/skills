@@ -1,6 +1,6 @@
 # Skills
 
-My own skills for Claude Code.
+Claude Code skills I wrote for myself. Take what you like.
 
 | Skill | What it does |
 | --- | --- |
